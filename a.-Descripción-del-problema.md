@@ -1,0 +1,1 @@
+Scrabble es un proyecto desarrollado por estudiantes del curso de _Algoritmos y Estructuras de Datos II_ del _Instituto Tecnológico de Costa Rica_, perteneciente a la carrera de _Ingeniería en Computadores_.
