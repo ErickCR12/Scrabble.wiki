@@ -60,4 +60,7 @@ a. Crear la clase Expert.
 b. Habilitar la conexión del servidor con el experto en palabras.
 c. Establecer una comunicación con el experto en palabras, por medio de correo electrónico, para validar la existencia de la palabra colocada por el jugador.
 d. Permitir que el experto en palabras pueda responder a la solicitud de validación de una nueva palabra colocada por el jugador.
-e. 
+e. Configurar al servidor para que maneje la respuesta del experto en palabras (decidir si la palabra se agrega o no al diccionario).
+```
+
+### Historia de usuario 9:
