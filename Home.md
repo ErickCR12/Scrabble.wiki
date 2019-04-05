@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://res.cloudinary.com/dfionqbqe/image/upload/v1554438231/Scrabble%20title.png" width="400"/>
+<img src="https://res.cloudinary.com/dfionqbqe/image/upload/v1554438231/Scrabble%20title.png" width="550"/>
 </p>
 
 ### Equipo:
