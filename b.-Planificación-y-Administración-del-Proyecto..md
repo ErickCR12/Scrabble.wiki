@@ -1,5 +1,6 @@
 ## Historias de Usuario:
-### Historia de Usuario 1:
+
+### Historia de usuario 1:
 ```
 a. Crear la clase Board.
 b. Posicionar LetterTiles en el board.
@@ -7,3 +8,44 @@ c. Establecer una matriz por reserva de memoria de 15x15 espacios, de tipo Lette
 d. Colocar multiplicadores en la matriz.
 e. Recibir el valor de multiplicador dependiendo de la posición en la que se coloque la ficha.
 ```
+
+### Historia de usuario 2:
+```
+a. Crear la clase Player.
+b. Generar un array donde se puedan almacenar las LetterTiles de cada jugador.
+c. Recibir las LetterTiles de manera aleatoria desde el gameDeck, en función de la cantidad de letras utilizadas en el turno.
+d. Validar que la cantidad de LetterTiles se mantenga constante en todos los jugadores.
+e. Permitir al jugador solicitar LetterTiles al gameDeck cuando este finalice su turno.
+```
+
+### Historia de usuario 3:
+```
+a. Crear una ventana de juego.
+b. Crear una matriz de cuadrados que simule el tablero del juego original.
+c. Crear frames en la interfaz gráfica que representen el deck de cada jugador.
+d. Permitir a los jugadores el arrastrar las letras del deck al tablero de juego.
+e. Asociar la colocación de palabras en la interfaz gráfica con la parte lógica del sistema.
+```
+
+### Historia de usuario 4:
+```
+a. Crear una lista de datos de tipo LetterTile que almacene la palabra creada por los jugadores.
+b. Almacenar, además de la letra correspondiente, la posición de las mismas dentro de la matriz de juego.
+c. Habilitar la opción para que el jugador envíe su palabra formada al tablero principal del servidor.
+```
+
+### Historia de usuario 5:
+```
+a. Habilitar al servidor para que reciba un JSON con la palabra formada por los jugadores.
+b. Habilitar al servidor para que reciba la posición de inicio de la palabra formada por los jugadores.
+c. Habilitar al servidor para que reciba si la palabra formada por los jugadores está ubicada de forma vertical u horizontal.
+d. Posicionar las LetterTiles que conforman la palabra formada por los jugadores en el tablero principal del servidor.
+```
+
+### Historia de usuario 6:
+```
+a. Crear un archivo de texto que contenga el diccionario de todas las partidas permitidas dentro del juego.
+b. Crear la clase Dictionary.
+```
+
+### Historia de usuario 7:
