@@ -17,7 +17,7 @@ puntos, siempre las de mayor frecuencia valen menos.
 La cantidad de fichas por letra y puntaje es: 
 
     ● 0 puntos: **Fichas en blanco** x2
-    ● 1 punto: **A**x12, **E**x12, **O**x9, **I**x6, **S**x6, **N**x5, **R**x5, **U**x5, **L**x4, **T**x4. 
+    ● 1 punto: ****A**** x12, **E**x12, **O**x9, **I**x6, **S**x6, **N**x5, **R**x5, **U**x5, **L**x4, **T**x4. 
     ● Insertion sort por velocidad (aleatoriamente de menor a mayor o viceversa). 
     ● Quick Sort por edad (aleatoriamente de menor a mayor o viceversa). 
     ● Arbol binario por familias. Visualmente se debe ver la alineación de los dragones como un 
