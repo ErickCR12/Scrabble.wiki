@@ -9,6 +9,7 @@ casillas, en las que **cada jugador coloca sus fichas**. Cada jugador recibe un 
 fichas (o letras) extraídas aleatoriamente. Las letras se encuentran **numeradas con su respectivo valor**,
 obteniéndose por cada palabra formada una puntuación que depende tanto del valor de las letras
 empleadas como de la posición de dichas letras dentro del tablero.
-En total hay 100 fichas, 98 marcadas con letras y dos en blanco (sin puntos, actúan como comodines
+
+En total hay **100 fichas, 98 marcadas con letras y dos en blanco** (sin puntos, actúan como comodines
 usándose para reemplazar letras). Según su frecuencia de aparición, las letras tienen más o menos
 puntos, siempre las de mayor frecuencia valen menos.
