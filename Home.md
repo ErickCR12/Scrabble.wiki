@@ -1,16 +1,13 @@
-# Scrabble!
-***
-**CE 2103 | Algoritmos y estructuras de Datos II**
-
-**Primer Semestre 2019**
-
-**Esteban Alvarado | Erick Barrantes | Óscar Araya**
-
-**Prof. Luis Diego Noguera**
-***
-
 <p align="center">
-  <img width="800" height="450" src="https://i.kinja-img.com/gawker-media/image/upload/s--iLSWEZRL--/c_scale,f_auto,fl_progressive,q_80,w_800/agipqjexluuapcmh5yhj.jpg">
+<img src="https://res.cloudinary.com/dfionqbqe/image/upload/v1554438231/Scrabble%20title.png" width="500"/>
 </p>
 
+
+### Equipo:
+* **Erick Barrantes** - *Desarrollador* - [ErickCR12](https://github.com/ErickCR12)
+* **Esteban Alvarado** - *Desarrollador* - [estalvgs1999](https://github.com/estalvgs1999)
+* **Oscar Araya** - *Desarrollador* - [OscarAraya18](https://github.com/OscarAraya18)
+
+### Responsable Técnico:
+* **Luis Diego Noguera Mena** - *Profesor del Curso*
 
