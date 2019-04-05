@@ -25,4 +25,9 @@ La cantidad de fichas por letra y puntaje es:
     ● 8 puntos: Jx1,LLx1,Ñx1,RRx1, Xx1.
     ● 10 puntos: Zx1.
 
+Scrabble es un juego multiplayer y cliente-servidor. El **servidor lleva el control de la puntuación de
+los jugadores y del estado actual del tablero**. El servidor tiene un **diccionario de palabras** (un
+archivo con todas las posibles palabras) para validar que las palabras propuestas por los
+jugadores sean correctas.
+
     
