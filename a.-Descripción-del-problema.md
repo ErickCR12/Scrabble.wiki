@@ -1,3 +1,7 @@
+<p align="center">
+<img src="https://res.cloudinary.com/dfionqbqe/image/upload/v1554438231/Scrabble%20title.png" width="200"/>
+</p>
+
 Scrabble es un proyecto desarrollado por estudiantes del curso de _Algoritmos y Estructuras de Datos II del Instituto Tecnológico de Costa Rica_, perteneciente a la carrera de _Ingeniería en Computadores_. 
 
 Scrabble es un **juego de mesa** en el cual cada jugador intenta ganar más puntos mediante la
