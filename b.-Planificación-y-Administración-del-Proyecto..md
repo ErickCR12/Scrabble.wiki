@@ -44,8 +44,20 @@ d. Posicionar las LetterTiles que conforman la palabra formada por los jugadores
 
 ### Historia de usuario 6:
 ```
-a. Crear un archivo de texto que contenga el diccionario de todas las partidas permitidas dentro del juego.
-b. Crear la clase Dictionary.
+a. Crear la clase Dictionary.
+b. Crear un archivo de texto que contenga el diccionario de todas las partidas permitidas dentro del juego.
 ```
 
 ### Historia de usuario 7:
+```
+a. Acceder al archivo de texto que contiene todas las palabras permitidas.
+b. Validar si la palabra formada por los jugadores existe entre las palabras permitidas del diccionario.
+```
+
+### Historia de usuario 8:
+```
+a. Crear la clase Expert.
+b. Habilitar la conexión del servidor con el experto en palabras.
+c. Establecer una comunicación con el experto en palabras, por medio de correo electrónico, para validar la existencia de la palabra colocada por el jugador.
+d. Permitir que el experto en palabras pueda responder a la solicitud de validación de una nueva palabra colocada por el jugador.
+e. 
