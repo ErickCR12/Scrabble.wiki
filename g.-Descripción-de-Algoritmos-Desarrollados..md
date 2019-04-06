@@ -23,19 +23,19 @@ Para modelar el tablero de juego se creó una clase ```Board``` , la cual es una
     gameBoard = (LetterTile* (*)[15]) malloc(sizeof((*gameBoard))*15);
     scoreBoard = (int (*)[15]) malloc(sizeof(*scoreBoard)*15);
 ```
-El **board** (Tablero) se puede iterar para dibujarlo, para acceder a sus elementos y para realizar operaciones con sus elementos. 
-**En cuanto a los amigos...** _Amigos_ se llaman los puntos con los que tiene conexión un punto, para este proyecto y debido a la estructura de la cuadrícula, cada punto puede tener un **máximo de 8 amigos**. Los amigos son referencia a objetos almacenadas en una **SimpleList<Dot>**, esta lista de amigos es la **base** del algoritmo de detección de figuras.
+El **board** (Tablero) permite acceder a sus elementos para realizar operaciones con sus elementos. 
+**Inicialmente...** el Board _tiene fichas vacías_ , es decir, no tienen una ```LetterTile``` asignada. El Board permite _insertar_ las fichas, creando un puntero a la ficha que contiene la letra requerida. Esta facilidad de acceder a las fichas funciona como la base del algoritmo.
 
-> Ejemplo: Si hay una conección entre d1 y d2, ambos de añaden como vecinos, es decir **d2** es amigo de **d1** y **d1** lo es **d2**.
+> Ejemplo: Si deseo agregar una LetterTile **<<A>>**  en el tablero en la posición (1,1).
 
-```java
-   d1.addFriend(d2);
-   d2.addFriend(d1);
-   //-------------------------
-   d1.getFriends(); --> [dot2]
-   d2.getFriends(); --> [dot1]
+```C++
+    // Añadir una ficha al tablero
+    LetterTile *tile = new LetterTile("a",1,1);
+    b->addLetterTile(2,3,tile);
+
+    // Comparar que la ficha se añade
+    ASSERT_STREQ("a",(b->getLetterTile(2,3))->getLetter().c_str());
 ```
-Esta lista de amigos es la que nos permite buscar las rutas que conectan dos puntos.
 
 ***
 
