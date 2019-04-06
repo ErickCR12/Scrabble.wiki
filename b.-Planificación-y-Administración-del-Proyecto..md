@@ -139,7 +139,18 @@ a. Verificar constantemente que el gameDeck, parte del sistema que contiene toda
 b. Establecer que si el gameDeck 
 ```
 
-### Historia de usuario 
+### Historia de usuario 21:
+```
+a. Solicitar a cada jugador su puntaje al finalizar la partida.
+b. Verificar cual es el jugador ganador en función de sus puntajes.
+c. Indicar a todos los jugadores cual de ellos ha sido el ganador, por medio de un mensaje proveniente del servidor.
+```
+
+### Historia de usuario 22:
+```
+a. Manejar la excepción que se genera cuando un jugador solicita entrar a una partida que ya esté llena.
+b. Notificar a este usuario que intentó ingresar a una partida llena que el juego ya se encuentra completo, por medio de una ventana.
+```
 
 ***
 ## Mapa de Historias de Usuario
