@@ -1,6 +1,6 @@
 # Algoritmos Desarrollados
 
-> "Scrabble es un juego multiplayer y cliente-servidor. El servidor lleva el control de la puntuación de los jugadores y del estado actual del tablero. El servidor tiene un diccionario de palabras (un archivo con todas las posibles palabras) para validar que las palabras propuestas por los jugadores sean correctas.."<br> **Especificación Proyecto 1 - Scrabble (CE 2103)**
+> "Cuando se presiona el botón, el servidor valida la palabra propuesta contra un diccionario de palabras válidas. Si la palabra es válida, se le conceden los puntos al jugador. Si la palabra no es correcta, el servidor se lo indica al jugador y le da dos opciones: intentar otra vez o consultar al experto. Si se consulta al experto, el servidor envía un SMS al experto para que valide la palabra. El experto puede responder al SMS aceptando o rechazando la palabra. SI es aceptada, la palabra se agrega al diccionario y se le da el puntaje al jugador."<br> **Especificación Proyecto 1 - Scrabble (CE 2103)**
 
 Para llevar a cabo este requerimiento, fue necesario desarrollar un algoritmo que detectara todas las posibles palabras que se forman con la entrada del usuario. En la _figura 1_ se observa un **resumen** (infografía) del algoritmo _Word Finder_.
 
@@ -26,7 +26,7 @@ Para modelar el tablero de juego se creó una clase ```Board``` , la cual es una
 El **board** (Tablero) permite acceder a sus elementos para realizar operaciones con sus elementos. 
 **Inicialmente...** el Board _tiene fichas vacías_ , es decir, no tienen una ```LetterTile``` asignada. El Board permite _insertar_ las fichas, creando un puntero a la ficha que contiene la letra requerida. Esta facilidad de acceder a las fichas funciona como la base del algoritmo.
 
-> Ejemplo: Si deseo agregar una LetterTile **<<A>>**  en el tablero en la posición (1,1).
+> Ejemplo: Si deseo agregar una LetterTile **<< A >>**  en el tablero en la posición (2,3).
 
 ```C++
     // Añadir una ficha al tablero
@@ -39,58 +39,64 @@ El **board** (Tablero) permite acceder a sus elementos para realizar operaciones
 
 ***
 
-### 2. **Las Rutas**
-Cada vez que se cree una línea, es decir se conecten dos puntos, se van a buscar todas las rutas que llevan a unir esos puntos. Para hacer esto será necesario realizar una búsqueda en los **amigos** del punto de inicio, hasta encontrar una **ruta** que termine en el punto final. Esta búsqueda de rutas se hace mediante una función recursiva.
+### 2. **Manejo del mensaje**
+> json: {"id":2,"word":"YOUR_WORD","firstRow":row,"firstCol":col,"is_Vertical":true/false}<br>
 
-```java
-   /*
-    * ruta --> Lista
-    * actual --> Dot
-    * final --> Dot
-    */
-   public void findShapes(ruta,actual,final){
-        if(actual.equals(final)){
-             // EJECUTE VERIFICACIÓN DE FIGURAS(PASO 3)
-        } else {
-           //  Revisa todos los amigos del punto
-           for(int i = 0; i < actual.getFriends().size(); i++){
-               //Obtiene el amigo
-               Dot next = actual.getFriends().get(i);
-               // Verifica que el amigo no exista en la ruta 
-               if(ruta.get(next) == null){
-                   ruta.add(actual);
-                   // Sección recursiva
-                   findShapes(ruta,next,final);
-                   ruta.remove(actual);
-               }
-           }
-        }
-   }
-```
-El algoritmo recibe una **lista** y dos instancias de **punto**. Primero realiza una comparación en la que pregunta si el punto inicial es igual al final, si no lo es, comenzará a buscar en los amigos del **primer punto**, tomará el primer amigo y añade el primero a la ruta. Ahora vuelve a la función pero ahora el**nodo actual** es el amigo, pregunta si es igual al final, si no lo es vuelve a tomar a su primer amigo y se añade el actual a la ruta; repetirá el proceso hasta que el actual sea igual al último(Encontró una ruta) o hasta que termine de recorrer las lista de amigos (No existen rutas entre ambos puntos). 
-Cada vez que se encuentre una ruta, se creará una figura temporal que debe ser **validada** . Si es aceptada se añade a la lista de figuras, y si no lo es regresa a buscar otra ruta.
+Cada vez que se el jugador ingrese una _"palabra", es decir coloque fichas en el tablero, se envía un mensaje por JSON al servidor para valide la palabra. Para hacer esto el servidor tiene un deserealizador que lo interpreta y comienza la el **proceso de validación** de la palabra intentada por el usuario.
 
-***
-### 3. **Las Figuras**
-Cuando ya existe una ruta que conecta ambos puntos, se crea una nueva **Figura**. La figura recibe como parámetros una lista de puntos(ruta) y el jugador al que pertenece la figura.
-```java
-   // ¿Cómo crear una figura?
-   Figura f = new Figura(ruta, jugador);
-```
-Ahora el algoritmo compara la figura creada con el resto de figuras almacenadas en la **lista de figuras**. Lo hace mediante el método _crash_, en el que utilizando la biblioteca **_java.awt.polygon_** que posee un método en el que se le pasan dos figuras y determina si ambos se intersecan (sus áreas). Por tanto si se intersecan la figura se descarta, por el contrario si no lo hace, **la figura se agrega** como una nueva a la lista de figuras.
-```java
-		boolean shapeCross = false;
+```C++
+   bool Game::recieveMessage(string json) {
 
-		for(int i = 0; i < shapes.size(); i++) {
-			GameShape tmp = shapes.get(i);
-			if(tmpShape.cross(tmp)) {
-				shapeCross = true;
-				break;
-			}
-		}
-		if(!shapeCross) {
-			shapes.add(tmpShape);
-		}
+    // Deserializar el mensaje
+    PlayerMessage *pJSON = new PlayerMessage();
+    pJSON->deserealize(json.c_str());
+    pJSON = pJSON->deserealize(json.c_str());
+
+    switch(pJSON->getID()){
+        case 1:
+            //confirmacion
+            break;
+        case 2:
+            // Mensaje de enviar la palabra
+            cout<<">> ID:2 --> AÑADIR PALABRA"<<endl;
+            addWord(pJSON->getWord(), pJSON->getFirstRow(), pJSON->getFirstCol(), pJSON->getIsVertical());
+            break;
+        case 3:
+            // PASS/PLAY AGAIN
+            break;
+        case 4:
+            //CONSULTAR AL EXPERTO
+            break;
+        default:
+           //ID NO IDENTIFICADO
+            break;
+    }
+
+    return true;
+}
 ```
 ***
-> Gracias a este algoritmo, el juego soporta cualquier tipo de polígono, desde triángulos a heptágonos y más.Cada lado de la figura aumenta al jugador el puntaje en 2. (puntaje de la Figura = n.vértices * 2). 
+### 3. Validar la palabra
+El algoritmo recibe una **palabra** ,la **posición inicial** de la palabra y un flag que indica si la palabra es **vertical**. Primero realiza una validación de la palabra insertada _tal cual_ , si la palabra está en el diccionario pasa a **addWord**, sino comenzará a buscar en el tablero si lo ingresado por el usuario crea una **palabra compuesta** con alguna palabra que ya está en el Board.
+Para ello realizará un recorrido vertical y uno horizontal en la fila y columna donde se colocó la palabra. Este recorrido se hace de derecha- izquierda y viceversa, concatenando palabras y añadiéndolas a un vector. Esto lo realizará hasta que llegue a una ficha "vacía". Realizará lo mismo en los sentidos permitidos. **(R;L;U;D)**  
+Cuando termine todos los ciclos, volverá a **validar** las palabras encontradas, si alguna coincide entra a **addWord**. 
+Si ninguna palabra es aceptada se envía al jugador un mensaje indicando que la palabra fue rechazada.
+
+***
+### 4. **AddWord**
+Cuando la palabra es aceptada, se iguala el Board interno al Board del juego. Luego, envía el mensaje de confirmación al cliente de que su palabra fue aceptada. Seguidamente notifica a todos los jugadores del cambio.
+```C++
+   // addWord
+   this->gameBoard: BoardTest;
+   sendSingleMessage(json,clients[getCurrentTurn()]);
+   sendMessageToAll(json_update);
+   nextTurn();
+```
+***
+### 5. ¿Y si no existe la palabra?
+Como se mencionó anteriormente si la palabra no es aceptada, se envía al jugador una notificación indicando que la palabra no fue aceptada. El servidor esperará una respuesta que puede ser:
+* **Pasar el turno:** El jugador pasa su turno. El servidor envía un mensaje a los demás que se ha cambiado de turno. 
+* **Jugar de nuevo:** El jugador realiza una nueva jugada.(El ciclo vuelve a iniciar)
+* **Consultar al experto:** Se envía una solicitud al experto para validar la palabra, si la valida la palabra se añade al diccionario y se ejecuta **addWord**.
+***
+> Gracias a este algoritmo, el juego puede validar las palabras, sean "únicas" o "compuestas". 
