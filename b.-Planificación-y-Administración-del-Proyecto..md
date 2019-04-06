@@ -143,5 +143,5 @@ b. Establecer que si el gameDeck
 
 ***
 ## Mapa de Historias de Usuario
-En este diagrama de usuario se puede observar el **plan de iteraciones** del proyecto, a su vez se puede ver asignada la **distribución de historias de usuario por criticalidad** , de manera que el proyecto se fuera desarrollando de manera incremental realizando lanzamientos de un producto funcional.
-En este mismo diagrama se aprecia la asignación de tareas entre los integrantes del equipo, mediante post-it del color correspondiente, así como un número que indica el peso que tendría el desarrollador en dicha iteración. _[En amarillo se encuentran las tareas conjuntas]_
+<p style='text-align: justify;'>En este diagrama de usuario se puede observar el **plan de iteraciones** del proyecto, a su vez se puede ver asignada la **distribución de historias de usuario por criticalidad** , de manera que el proyecto se fuera desarrollando de manera incremental realizando lanzamientos de un producto funcional.
+En este mismo diagrama se aprecia la asignación de tareas entre los integrantes del equipo, mediante post-it del color correspondiente, así como un número que indica el peso que tendría el desarrollador en dicha iteración. _[En amarillo se encuentran las tareas conjuntas]_<p>
