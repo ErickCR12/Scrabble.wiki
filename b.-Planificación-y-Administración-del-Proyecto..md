@@ -1,4 +1,32 @@
-## Historias de Usuario:
+## Historias de Usuario
+
+| Historia de usuario | Descripción|
+| --- | --- |
+| Historia de usuario 1 | Visualizar un tablero en el GUI que muestre una matriz de 15x15 espacios donde los jugadores podrán colocar sus fichas al formar palabras |
+| Historia de usuario 2 | Generar un deck de siete fichas por jugador, que se mantendrá constante aunque se formen palabras colocandolas en el tablero |
+| Historia de usuario 3 | Programar un algoritmo de drag and drop que permita arrastrar las fichas de juego sobre el tablero, y colocarlas en la posición deseada para la formación de palabras |
+| Historia de usuario 4 | Formar palabras con las fichas colocadas por los jugadores |
+| Historia de usuario 5 | Identificar si las palabras se están formando vertical u horizontalmente. No es permitida la creación de palabras colocadas en posición diagonal |
+| Historia de usuario 6 | Crear un diccionario de palabras en español que contenga todas las posibles palabras que pueden ser formadas por los jugadores |
+| Historia de usuario 7 | Diseñar un algoritmo que valide si la palabra formada por un jugador existe en el diccionario previamente creado |
+| Historia de usuario 8 | Crear un experto en palabras que permita validar si una palabra colocada por un jugador, que no esté contenida en el diccionario, existe o no |
+| Historia de usuario 9 | Permitir que el experto en palabras valide si las palabras existen, y en caso de existir, agregarlas al diccionario del juego |
+| Historia de usuario 10 | Diseñar el juego de forma que se permitan 2,3 o 4 jugadores por cada partida |
+| Historia de usuario 11 | Diseñar el juego con un funcionamiento de tipo Cliente-Servidor |
+| Historia de usuario 12 | Crear un botón que permita a los jugadores terminar su turno |
+| Historia de usuario 13 | Actualizar constantemente el tablero con cada turno, y reflejar estos cambios en la  interfaz gráfica de los clientes |
+| Historia de usuario 14 | Programar un deck finito de 100 fichas de donde todos los jugadores reciben la cantidad que gastan al formar palabras |
+| Historia de usuario 15 | Asociar un puntaje específico a cada ficha |
+| Historia de usuario 16 | Generar espacios multiplicadores en el tablero y la matriz de juego, tanto a nivel de lógica del servidor como de representación en la interfaz gráfica |
+| Historia de usuario 17 | Mostrar una tabla de puntajes con la puntuación de todos los jugadores de la partida |
+| Historia de usuario 18 | Programar un botón que permita a los jugadores finalizar la partida |
+| Historia de usuario 19 | Generar un código de acceso que deberá ser especificado por cada usuario que quiera ingresar a la partida |
+| Historia de usuario 20 | Generar un property file para el IP y la información de la comunicación con el experto en palabras |
+| Historia de usuario 21 | Terminar la partida en caso de que se acaben las fichas del deck principal del juego  |
+| Historia de usuario 22 | Valorar el puntaje de todos los jugadores y asignar un ganador en función del jugador con más puntos |
+
+
+## Descomposición de cada historia de usuario en tareas:
 
 ### Historia de usuario 1:
 ```
@@ -157,3 +185,5 @@ b. Notificar a este usuario que intentó ingresar a una partida llena que el jue
 En este diagrama de usuario se puede observar el **plan de iteraciones** del proyecto, a su vez se puede ver asignada la **distribución de historias de usuario por criticalidad** , de manera que el proyecto se fuera desarrollando de manera incremental realizando lanzamientos de un producto funcional.En este mismo diagrama se aprecia la asignación de tareas entre los integrantes del equipo, mediante post-it del color correspondiente, así como un número que indica el peso que tendría el desarrollador en dicha iteración. [En amarillo se encuentran las tareas conjuntas]
 ![User_Story_Map_Scrabble](https://github.com/ErickCR12/Scrabble/blob/master/ClientProject/images/Wiki_resources/Scrabble%20_User%20Story%20Map.jpg)
 > ¡Para ver esta imagen en grande, click [aquí](https://raw.githubusercontent.com/ErickCR12/Scrabble/master/ClientProject/images/Wiki_resources/Scrabble%20_User%20Story%20Map.jpg)!
+
+
