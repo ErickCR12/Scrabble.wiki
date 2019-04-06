@@ -64,3 +64,66 @@ e. Configurar al servidor para que maneje la respuesta del experto en palabras (
 ```
 
 ### Historia de usuario 9:
+```
+a. Diseñar una función que conecte con la clase Dictionary en caso de que el experto haya validado la palabra y se quiere añadir al mismo.
+```
+
+### Historia de usuario 10:
+```
+a. Habilitar que el juego permita salas de dos, tres o cuatro jugadores por partida.
+```
+
+###Historia de usuario 11:
+```
+a. Crear la clase Server.
+b. Crear la clase Client.
+c. Crear una simulación de comunicación entre el cliente y el servidor.
+d. Implementar un algoritmo que cifre y descifre JSON en ambas clases cliente y servidor.
+e. Establecer una comunicación entre los clientes y el servidor por medio de sockets.
+f. Enviar mensajes al servidor una vez se haya finalizado el turno de los jugadores.
+g. Recibir una respuesta desde el servidor a los clientes una vez se haya analizado la información recibida.
+```
+
+### Historia de usuario 12:
+```
+a. Generar un botón en la ventana de juego que permita a los jugadores terminar su turno y enviar la información al servidor.
+```
+
+### Historia de usuario 13:
+```
+a. Generar una actualización constante sobre los tableros de todos los jugadores cada vez que un jugador finalice su turno y su información enviada sea analizada por el servidor.
+```
+
+### Historia de usuario 14:
+```
+a. Generar un archivo csv que contenga la letra, la puntuación y la cantidad de fichas de cada uno de los jugadores.
+b. Crear la clase LetterTile.
+c. Leer el archivo csv e instanciar las letterTiles en función de la información contenida en dicho archivo.
+```
+
+### Historia de usuario 15:
+```
+a. Programar un atributo puntuación a los objetos de la clase LetterTile.
+```
+
+### Historia de usuario 16:
+```
+a. Generar un archivo csv que contenga la configuración de la matriz de juego y sus multiplicadores de puntaje.
+b. Crear un atributo de la clase Board que sea una matriz de enteros.
+c. Leer el csv con la configuración de la matriz de juego y llenar esta matriz de enteros del Board con esta información.
+```
+
+### Historia de usuario 17:
+```
+a. Establecer una estructura dentro del jugador que contenga las puntuaciones de los otros jugadores.
+b. Representar en el GUI el puntaje de cada jugador.
+```
+
+### Historia de usuario 19:
+```
+a. Crear una ventana para el menú de inicio.
+b. Programar que esta ventana permita crear una nueva partida o unirse a una ya existente.
+c. Al seleccionar la opción de crear partida, desplegar una ventana donde se especifique el número de jugadores que podrán unirse al usuario.
+d. Al seleccionar la opción de unirse a partida, desplegar una ventana donde se solicite el código de la partida a la que el jugador quiere unirse.
+```
+
