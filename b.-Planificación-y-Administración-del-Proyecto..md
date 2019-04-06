@@ -26,6 +26,7 @@
 | Historia de usuario 22 | Valorar el puntaje de todos los jugadores y asignar un ganador en función del jugador con más puntos |
 
 
+
 ## Descomposición de cada historia de usuario en tareas:
 
 ### Historia de usuario 1:
@@ -182,7 +183,7 @@ b. Notificar a este usuario que intentó ingresar a una partida llena que el jue
 
 ***
 ## Mapa de Historias de Usuario
-En este diagrama de usuario se puede observar el **plan de iteraciones** del proyecto, a su vez se puede ver asignada la **distribución de historias de usuario por criticalidad** , de manera que el proyecto se fuera desarrollando de manera incremental realizando lanzamientos de un producto funcional.En este mismo diagrama se aprecia la asignación de tareas entre los integrantes del equipo, mediante post-it del color correspondiente, así como un número que indica el peso que tendría el desarrollador en dicha iteración. [En amarillo se encuentran las tareas conjuntas]
+En este diagrama de usuario se puede observar el **plan de iteraciones** del proyecto, a su vez se puede ver asignada la **distribución de historias de usuario por criticalidad** , de manera que el proyecto se fuera desarrollando de manera incremental realizando lanzamientos de un producto funcional. En este mismo diagrama se aprecia la **asignación de tareas entre los integrantes del equipo**, mediante post-it del color correspondiente, así como un número que indica el peso que tendría el desarrollador en dicha iteración. [En amarillo se encuentran las tareas conjuntas]
 ![User_Story_Map_Scrabble](https://github.com/ErickCR12/Scrabble/blob/master/ClientProject/images/Wiki_resources/Scrabble%20_User%20Story%20Map.jpg)
 > ¡Para ver esta imagen en grande, click [aquí](https://raw.githubusercontent.com/ErickCR12/Scrabble/master/ClientProject/images/Wiki_resources/Scrabble%20_User%20Story%20Map.jpg)!
 
