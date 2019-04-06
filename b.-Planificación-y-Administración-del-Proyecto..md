@@ -25,8 +25,7 @@
 | Historia de usuario 21 | Terminar la partida en caso de que se acaben las fichas del deck principal del juego  |
 | Historia de usuario 22 | Valorar el puntaje de todos los jugadores y asignar un ganador en función del jugador con más puntos |
 
-
-
+***
 ## Descomposición de cada historia de usuario en tareas:
 
 ### Historia de usuario 1:
