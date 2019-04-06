@@ -73,7 +73,7 @@ a. Diseñar una función que conecte con la clase Dictionary en caso de que el e
 a. Habilitar que el juego permita salas de dos, tres o cuatro jugadores por partida.
 ```
 
-###Historia de usuario 11:
+### Historia de usuario 11:
 ```
 a. Crear la clase Server.
 b. Crear la clase Client.
@@ -119,7 +119,7 @@ a. Establecer una estructura dentro del jugador que contenga las puntuaciones de
 b. Representar en el GUI el puntaje de cada jugador.
 ```
 
-### Historia de usuario 19:
+### Historia de usuario 18:
 ```
 a. Crear una ventana para el menú de inicio.
 b. Programar que esta ventana permita crear una nueva partida o unirse a una ya existente.
