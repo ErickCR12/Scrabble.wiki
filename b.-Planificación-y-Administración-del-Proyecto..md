@@ -126,4 +126,5 @@ b. Programar que esta ventana permita crear una nueva partida o unirse a una ya 
 c. Al seleccionar la opción de crear partida, desplegar una ventana donde se especifique el número de jugadores que podrán unirse al usuario.
 d. Al seleccionar la opción de unirse a partida, desplegar una ventana donde se solicite el código de la partida a la que el jugador quiere unirse.
 ```
-
+***
+### User Story Map
