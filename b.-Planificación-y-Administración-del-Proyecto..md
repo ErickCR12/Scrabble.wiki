@@ -1,3 +1,7 @@
+<p align="center">
+<img src="https://res.cloudinary.com/dfionqbqe/image/upload/v1554438231/Scrabble%20title.png" width="300"/>
+</p>
+
 ## Historias de Usuario
 
 | Historia de usuario | Descripción|
