@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://res.cloudinary.com/dfionqbqe/image/upload/v1554438231/Scrabble%20title.png" width="550"/>
+<img src="https://res.cloudinary.com/dfionqbqe/image/upload/v1554438231/Scrabble%20title.png" width="500"/>
 </p>
 
 ### Equipo:
@@ -9,3 +9,8 @@
 
 ### Responsable Técnico:
 * **Luis Diego Noguera Mena** - *Profesor del Curso*
+
+***
+<p align="center">
+<img src="https://res.cloudinary.com/dfionqbqe/image/upload/v1554439121/Tec%20logo.png" width="200"/>
+</p>
