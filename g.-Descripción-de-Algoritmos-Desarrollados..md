@@ -78,13 +78,50 @@ Cada vez que se el jugador ingrese una _"palabra", es decir coloque fichas en el
 ***
 ### 3. Validar la palabra
 El algoritmo recibe una **palabra** ,la **posición inicial** de la palabra y un flag que indica si la palabra es **vertical**. Primero realiza una validación de la palabra insertada _tal cual_ , si la palabra está en el diccionario pasa a **addWord**, sino comenzará a buscar en el tablero si lo ingresado por el usuario crea una **palabra compuesta** con alguna palabra que ya está en el Board.
+```C++
+   bool Game::validateWord(string word, int row, int col, bool isVertical) {
+    if (gameDictionary->searchInDictionary(word)) {
+
+        addWord(word, row, col, isVertical); //Añadir la palabra
+        nextTurn(); // Setea el sgte turno
+        gameBoard->printGameBoard();
+
+    } 
+   }
+```
 Para ello realizará un recorrido vertical y uno horizontal en la fila y columna donde se colocó la palabra. Este recorrido se hace de derecha- izquierda y viceversa, concatenando palabras y añadiéndolas a un vector. Esto lo realizará hasta que llegue a una ficha "vacía". Realizará lo mismo en los sentidos permitidos. **(R;L;U;D)**  
-Cuando termine todos los ciclos, volverá a **validar** las palabras encontradas, si alguna coincide entra a **addWord**. 
+Cuando termine todos los ciclos, volverá a **validar** las palabras encontradas, si alguna coincide acepta la **palabra**. 
+```C++
+      else {
+
+        addWord(word, row, col, isVertical); // Añadir la palabra
+
+        // Iteracion vertical
+        string vert_word = verticalIterator(word, row, col, isVertical);
+
+        if (gameDictionary->searchInDictionary(vert_word)) {
+            gameBoard->printGameBoard();
+            return true;
+        }
+
+        // Iteracion Horizontal
+        string hor_word = horizontalIterator(word, row, col, isVertical);
+
+        if (gameDictionary->searchInDictionary(hor_word)) {
+            gameBoard->printGameBoard();
+            return true;
+        } else {
+            resetBoard(word.length(), row, col, isVertical);
+            cout<<"Palabra no encontrada"<<endl;
+            gameBoard->printGameBoard();
+        }
+    }
+```
 Si ninguna palabra es aceptada se envía al jugador un mensaje indicando que la palabra fue rechazada.
 
 ***
 ### 4. **AddWord**
-Cuando la palabra es aceptada, se iguala el Board interno al Board del juego. Luego, envía el mensaje de confirmación al cliente de que su palabra fue aceptada. Seguidamente notifica a todos los jugadores del cambio.
+Se encarga de insertar la palabra en el tablero. Luego,si la palabra es aceptada, envía el mensaje de confirmación al cliente de que su palabra fue aceptada. Seguidamente notifica a todos los jugadores del cambio.
 ```C++
    // addWord
    this->gameBoard: BoardTest;
@@ -92,6 +129,8 @@ Cuando la palabra es aceptada, se iguala el Board interno al Board del juego. Lu
    sendMessageToAll(json_update);
    nextTurn();
 ```
+Caso contrario ejecuta el algoritmo **Word Finder**.
+
 ***
 ### 5. ¿Y si no existe la palabra?
 Como se mencionó anteriormente si la palabra no es aceptada, se envía al jugador una notificación indicando que la palabra no fue aceptada. El servidor esperará una respuesta que puede ser:
