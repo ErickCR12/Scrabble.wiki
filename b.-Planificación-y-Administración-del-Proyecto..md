@@ -126,6 +126,19 @@ b. Programar que esta ventana permita crear una nueva partida o unirse a una ya 
 c. Al seleccionar la opción de crear partida, desplegar una ventana donde se especifique el número de jugadores que podrán unirse al usuario.
 d. Al seleccionar la opción de unirse a partida, desplegar una ventana donde se solicite el código de la partida a la que el jugador quiere unirse.
 ```
+
+### Historia de usuario 19:
+```
+a. Generar un archivo que contenga las configuraciones de IP y de comunicación con el experto en palabras.
+b. Establecer una función que lea y cargue la información de este archivo al programa.
+```
+
+### Historia de usuario 20:
+```
+a. Verificar constantemente que el gameDeck, parte del sistema que contiene todas las letterTiles que son repartidas a los jugadores con la formación de cada palabra, no se encuentre vacío.
+b. Establecer que si el gameDeck 
+```
+
 ***
 ### User Story Map
 En este diagrama de usuario se puede observar el **plan de iteraciones** del proyecto, a su vez se puede ver asignada la **distribución de historias de usuario por criticalidad** , de manera que el proyecto se fuera desarrollando de manera incremental realizando lanzamientos de un producto funcional.
