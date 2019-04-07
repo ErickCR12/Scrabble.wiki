@@ -4,5 +4,5 @@
 ***
 ## Diagrama de Clases - Cliente
 ![Diagrama_clases_server_UML](https://github.com/ErickCR12/Scrabble/blob/master/ClientProject/images/Wiki_resources/Client%20Class%20Diagram.png)
-> ¡Para ver el diagrama en una ventana aparte ingrese [aquí](https://raw.githubusercontent.com/ErickCR12/Scrabble/master/ClientProject/images/Wiki_resources/Client%20Class%20Diagram.png) !
+> Ver la [imágen](https://raw.githubusercontent.com/ErickCR12/Scrabble/master/ClientProject/images/Wiki_resources/Client%20Class%20Diagram.png) en tamaño completo.
 ***
