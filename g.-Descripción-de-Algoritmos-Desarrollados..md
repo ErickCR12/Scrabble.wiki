@@ -4,9 +4,6 @@
 
 Para llevar a cabo este requerimiento, fue necesario desarrollar un algoritmo que detectara todas las posibles palabras que se forman con la entrada del usuario. En la _figura 1_ se observa un **resumen** (infografía) del algoritmo _Word Finder_.
 
-![](https://github.com/estalvgs1999/Programacion-101-python/blob/master/Documents/Esteban/TEC/IDC/PROGRAMACION%20101/TALLER/TAREAS/TAREA%231/FIND%20SHAPES%20ALGORITHM.png)
-**Figura 1.** Algoritmo de detección de palabras "Word Finder"
-
 ***
 
 ## Word Finder
