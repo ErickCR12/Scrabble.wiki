@@ -3,6 +3,9 @@
 > "Cuando se presiona el botón, el servidor valida la palabra propuesta contra un diccionario de palabras válidas. Si la palabra es válida, se le conceden los puntos al jugador. Si la palabra no es correcta, el servidor se lo indica al jugador y le da dos opciones: intentar otra vez o consultar al experto. Si se consulta al experto, el servidor envía un SMS al experto para que valide la palabra. El experto puede responder al SMS aceptando o rechazando la palabra. SI es aceptada, la palabra se agrega al diccionario y se le da el puntaje al jugador."<br> **Especificación Proyecto 1 - Scrabble (CE 2103)**
 
 Para llevar a cabo este requerimiento, fue necesario desarrollar un algoritmo que detectara todas las posibles palabras que se forman con la entrada del usuario. En la _figura 1_ se observa un **resumen** (infografía) del algoritmo _Word Finder_.
+<p align="center">
+<img width= "620" height="312" src="https://github.com/ErickCR12/Scrabble/blob/master/ClientProject/images/Wiki_resources/Captura%20de%20pantalla%20de%202019-04-08%2002-40-06.png?raw=true">
+</p>
 
 ***
 
@@ -22,7 +25,9 @@ Para modelar el tablero de juego se creó una clase ```Board``` , la cual es una
 ```
 El **board** (Tablero) permite acceder a sus elementos para realizar operaciones con sus elementos. 
 **Inicialmente...** el Board _tiene fichas vacías_ , es decir, no tienen una ```LetterTile``` asignada. El Board permite _insertar_ las fichas, creando un puntero a la ficha que contiene la letra requerida. Esta facilidad de acceder a las fichas funciona como la base del algoritmo.
-
+<p align="center">
+<img width= "620" height="312" src="https://github.com/ErickCR12/Scrabble/blob/master/ClientProject/images/Wiki_resources/Captura%20de%20pantalla%20de%202019-04-08%2002-40-49.png">
+</p>
 > Ejemplo: Si deseo agregar una LetterTile **<< A >>**  en el tablero en la posición (2,3).
 
 ```C++
@@ -72,9 +77,37 @@ Cada vez que se el jugador ingrese una _"palabra", es decir coloque fichas en el
     return true;
 }
 ```
+**Tabla 1. Descripción de los mensajes enviados por PlayerMessage** </br>
+
+***
+
+| JSON ID  | Descripción |
+| ------------- | ------------- |
+| 1  | CONFIRM  |
+| 2  | SEND WORD  |
+| 3  | PASS/PLAY AGAIN  |
+| 4  | EXPERT REQUEST  |
+
+**Tabla 2. Descripción de los mensajes enviados por ServerMessage**</br>
+
+***
+
+| JSON ID  | Descripción |
+| ------------- | ------------- |
+| 1  | INIT_MSG  |
+| 2  | SEND TILES  |
+| 3  | APROVED WORD  |
+| 4  | UPDATE  |
+| 5  | WINNER  |
+
 ***
 ### 3. Validar la palabra
-El algoritmo recibe una **palabra** ,la **posición inicial** de la palabra y un flag que indica si la palabra es **vertical**. Primero realiza una validación de la palabra insertada _tal cual_ , si la palabra está en el diccionario pasa a **addWord**, sino comenzará a buscar en el tablero si lo ingresado por el usuario crea una **palabra compuesta** con alguna palabra que ya está en el Board.
+El algoritmo recibe una **palabra** ,la **posición inicial** de la palabra y un flag que indica si la palabra es **vertical**. 
+<p align="center">
+<img width= "420" height="312" src="https://github.com/ErickCR12/Scrabble/blob/master/ClientProject/images/Wiki_resources/Captura%20de%20pantalla%20de%202019-04-08%2002-41-57.png">
+</p>
+
+Primero realiza una validación de la palabra insertada _tal cual_ , si la palabra está en el diccionario pasa a **addWord**, sino comenzará a buscar en el tablero si lo ingresado por el usuario crea una **palabra compuesta** con alguna palabra que ya está en el Board.
 ```C++
    bool Game::validateWord(string word, int row, int col, bool isVertical) {
     if (gameDictionary->searchInDictionary(word)) {
